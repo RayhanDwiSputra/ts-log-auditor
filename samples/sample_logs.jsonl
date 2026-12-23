@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-23T08:10:00Z","service":"auth-api","level":"INFO","message":"User login succeeded"}
+{"timestamp":"2026-12-23T08:12:04Z","service":"payment-worker","level":"ERROR","message":"Gateway timeout after 5000ms"}
+{"timestamp":"2026-12-23T08:15:19Z","service":"payment-worker","level":"ERROR","message":"Gateway timeout after 5000ms"}
+{"timestamp":"2026-12-23T08:18:45Z","service":"billing-api","level":"WARN","message":"Retry queue above 80%"}
+{"timestamp":"2026-12-23T08:20:01Z","service":"auth-api","level":"ERROR","message":"Invalid token signature"}

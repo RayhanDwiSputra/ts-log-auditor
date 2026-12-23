@@ -1,0 +1,18 @@
+{
+  "name": "ts-log-auditor",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript CLI for parsing JSONL logs, checking error thresholds, and exporting MD/JSON/CSV audit reports.",
+  "type": "module",
+  "bin": {
+    "ts-log-auditor": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "start": "npm run build && node dist/src/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
