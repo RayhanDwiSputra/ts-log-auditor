@@ -2,6 +2,7 @@
 
 Zero-dependency runtime **TypeScript** CLI for parsing JSONL logs, checking `ERROR`/`CRITICAL` thresholds, and exporting audit reports in Markdown, JSON, or CSV.
 
+
 ## Project Structure
 
 - `src/models.ts` — TypeScript interfaces and log audit types
@@ -12,16 +13,18 @@ Zero-dependency runtime **TypeScript** CLI for parsing JSONL logs, checking `ERR
 - `tests/parser.test.ts` — Unit tests using `node:test`
 - `samples/sample_logs.jsonl` — Sample JSONL log dataset
 
+
 ## Quick Start
 
-```bash
 npm install
 npm test
 npm start -- samples/sample_logs.jsonl --threshold 2 --output reports/audit.md
 npm start -- samples/sample_logs.jsonl --threshold 2 --output reports/audit.json
 npm start -- samples/sample_logs.jsonl --threshold 2 --output reports/audit.csv
 
-CLI Options
+
+## CLI Options
+
 <input.jsonl> — Path to the JSONL log file
 
 --service <name> — Filter logs by service name (case-insensitive)
@@ -34,7 +37,9 @@ CLI Options
 
 -h, --help — Show usage information
 
-Exit Codes
+
+## Exit Codes
+
 0 — Normal / threshold not breached
 
 1 — --fail-on-alert set and threshold breached
